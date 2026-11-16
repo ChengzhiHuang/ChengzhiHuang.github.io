@@ -1,0 +1,26 @@
+AutoreleasePool 本地调试输出（脱敏节录）
+
+调试命令
+(lldb) expr (void)_objc_autoreleasePoolPrint()
+
+以下是原记录中各调试步骤的待释放计数。循环后记录重复打印了同一份池内容，此处列一次。
+
+运行循环前
+33 releases pending.
+
+运行循环后，循环体内有 @autoreleasepool
+36394 releases pending.
+
+使用外层 @autoreleasepool 释放 NSDirectoryEnumerator 后
+13 releases pending.
+
+运行循环后，未在循环内外添加 @autoreleasepool
+107202 releases pending.
+
+循环后日志中出现的部分 Foundation 运行时类名
+__NSCFString
+NSPathStore2
+__NSDictionaryI
+NSFileAttributes
+NSURL
+NSConcreteData

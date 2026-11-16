@@ -50,6 +50,14 @@
       "sha256": "12dcd342306464833fd26d57e0496ea3ece07b2b1e38dd161984bb9e058701f4"
     },
     {
+      "permalink": "nsfilemanager-url-enumeration",
+      "status": "approved",
+      "reviewer": "ChengzhiHuang",
+      "reviewedAt": "2026-11-16T05:01:39.319Z",
+      "imagesManuallyReviewed": true,
+      "sha256": "381868a577fc9445c1d4ebbc384f58c13d4864945dbd474ae9504f5249ff4265"
+    },
+    {
       "permalink": "objc-uninitialized-locals",
       "status": "approved",
       "reviewer": "ChengzhiHuang",
