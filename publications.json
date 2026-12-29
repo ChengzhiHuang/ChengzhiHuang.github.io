@@ -90,6 +90,14 @@
       "sha256": "644ddb9548508c23cef971d59fbc43cf3a87f3d879827ea7141b9ce03bf550c0"
     },
     {
+      "permalink": "thinlto-weak-symbol",
+      "status": "approved",
+      "reviewer": "ChengzhiHuang",
+      "reviewedAt": "2026-12-29T12:46:30.000Z",
+      "imagesManuallyReviewed": true,
+      "sha256": "5568a4d8c9d19bc5aa3c0bbf22169d616820f7d793ed4120383f7313ac75bc64"
+    },
+    {
       "permalink": "vm-read-overwrite",
       "status": "approved",
       "reviewer": "ChengzhiHuang",
